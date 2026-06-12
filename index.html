@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Aceptas ser la mujer de mi vida? ❤️</title>
+    <!-- Google Fonts para tipografía prémium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo de pantalla especial (wallpaper) al aceptar -->
+    <div id="background-overlay" class="background-overlay"></div>
+
+    <!-- Contenedor para la animación de corazones flotantes -->
+    <div id="contenedor-corazones" class="contenedor-corazones"></div>
+
+    <!-- Pantalla Inicial (Pregunta) -->
+    <main id="pantalla-inicial" class="pantalla activa">
+        <div class="tarjeta-romantica glass">
+            <div class="icono-decorativo">
+                <span class="corazon-latido">❤️</span>
+            </div>
+            <h1 class="titulo-pregunta">¿Aceptas ser la mujer de mi vida?</h1>
+            <div class="grupo-botones">
+                <button id="btn-si" class="btn btn-si">Sí</button>
+                <button id="btn-no" class="btn btn-no">No</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pantalla Final (Mensaje y Carrusel) -->
+    <section id="pantalla-final" class="pantalla">
+        <div class="tarjeta-romantica glass tarjeta-ancha">
+            <div class="icono-decorativo-celebracion">
+                <span class="corazon-destello">💖</span>
+            </div>
+            <h1 class="titulo-celebracion">Sabía que dirías que sí ❤️</h1>
+            <p class="mensaje-amor">Eres una de las partes más bonitas de mi vida. Gracias por existir y por hacer mis días mejores.</p>
+            
+            <!-- Carrusel de Fotos -->
+            <div class="contenedor-carrusel">
+                <div class="carrusel-pantalla">
+                    <div id="carrusel-diapositivas" class="carrusel-diapositivas">
+                        <div class="carrusel-item activa"><img src="artes/1.jpeg" alt="Momento romántico 1" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/2.jpeg" alt="Momento romántico 2" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/3.jpeg" alt="Momento romántico 3" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/4.jpeg" alt="Momento romántico 4" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/5.jpeg" alt="Momento romántico 5" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/6.jpeg" alt="Momento romántico 6" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/7.jpeg" alt="Momento romántico 7" loading="lazy"></div>
+                        <div class="carrusel-item"><img src="artes/8.jpeg" alt="Momento romántico 8" loading="lazy"></div>
+                    </div>
+                </div>
+
+                <!-- Botones de Navegación del Carrusel -->
+                <button id="carrusel-btn-prev" class="carrusel-btn cbtn-prev" aria-label="Imagen anterior">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button id="carrusel-btn-next" class="carrusel-btn cbtn-next" aria-label="Imagen siguiente">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+
+                <!-- Indicadores de Posición (Dots) -->
+                <div id="carrusel-indicadores" class="carrusel-indicadores">
+                    <!-- Los dots se generarán dinámicamente con JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
